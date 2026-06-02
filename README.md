@@ -22,4 +22,5 @@ npx serve .
 
 ## Contact
 
-WhatsApp: [+961 76 756 987](https://wa.me/96176756987)
+- Email: [nicolassaikali99@gmail.com](mailto:nicolassaikali99@gmail.com)
+- WhatsApp: [+961 76 756 987](https://wa.me/96176756987)
